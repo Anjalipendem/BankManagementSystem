@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Bank Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bank Management System</h1>
+
+        <input type="number" id="accNo" placeholder="Account Number">
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <div class="buttons">
+            <button onclick="createAccount()">Create Account</button>
+            <button onclick="deposit()">Deposit</button>
+            <button onclick="withdraw()">Withdraw</button>
+            <button onclick="display()">Display</button>
+        </div>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
